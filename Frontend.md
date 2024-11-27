@@ -1,1 +1,0 @@
-WolfJobs frontend implementation
