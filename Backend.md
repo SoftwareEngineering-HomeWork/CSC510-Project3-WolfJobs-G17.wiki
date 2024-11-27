@@ -1,6 +1,5 @@
 WolfJobs API
 
-User Authentication and Profile Management
 1. createSession: User Sign-In
 Description: Authenticates a user based on email and password, then generates a JSON Web Token (JWT) for session management.
 Process:
@@ -8,8 +7,6 @@ Checks if a user with the provided email exists in the database.
 Validates the password against the stored credentials.
 Returns a JWT token if authentication is successful.
 Error Handling: Returns status code 422 for invalid credentials and 500 for server errors.
-\
-
 
 
 
